@@ -1,0 +1,17 @@
+class: Game
+
+fields:
+  ### The court the game is on.
+  court: String
+  ### The first player on the first team.
+  t1p1: Player
+  ### The second player on the first team.
+  t1p2: Player?
+  ### The first player on the second team.
+  t2p1: Player
+  ### The second player on the second team.
+  t2p2: Player?
+  ### The score of the first team.
+  t1score: int
+  ### The score fo the second team.
+  t2score: int

@@ -1,0 +1,19 @@
+class: League
+table: leagues
+fields:
+  ### The name of the league.
+  name: String
+  ### The date of the league.
+  eventDate: DateTime
+  ### The location of the league.
+  location: String?
+  ### The clubId of the hosting club.
+  clubId: String?, scope=serverOnly
+  ### The list of players.
+  players: List<Player>
+  ### The list of courts used by the league.
+  courts: List<String>
+  ### The list of current games.
+  games: List<Game>
+  ### The list of completed games.
+  completedGames: List<Game>

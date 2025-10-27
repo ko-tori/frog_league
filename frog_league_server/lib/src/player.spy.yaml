@@ -1,0 +1,7 @@
+class: Player
+
+fields:
+  ### The name of the player.
+  name: String
+  ### The id of the player.
+  id: String
